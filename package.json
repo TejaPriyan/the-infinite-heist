@@ -1,0 +1,23 @@
+{
+  "name": "infinite-heist",
+  "private": true,
+  "version": "1.0.0",
+  "description": "THE INFINITE HEIST - AI-Director Co-Op Escape Room Browser Game",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -p \"[{name}]\" -n \"SERVER,WEB\" -c \"cyan,magenta\" \"npm run dev:server\" \"npm run dev:web\"",
+    "build": "npm run build --workspace=@infinite-heist/shared && npm run build --workspace=@infinite-heist/server && npm run build --workspace=@infinite-heist/web",
+    "dev:server": "npm run dev --workspace=@infinite-heist/server",
+    "dev:web": "npm run dev --workspace=@infinite-heist/web",
+    "test": "npm run test --workspace=@infinite-heist/shared"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "concurrently": "^10.0.6",
+    "typescript": "^5.6.3",
+    "vitest": "^5.1.2"
+  }
+}

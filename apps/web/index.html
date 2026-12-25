@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE INFINITE HEIST · 3D AI-Director Co-Op Stealth Escape Game</title>
+    <meta
+      name="description"
+      content="Play THE INFINITE HEIST — a 3D Three.js cooperative stealth-heist game powered by THE WARDEN, an adaptive AI Game Director across an 11-room procedural facility with 7-state guard AI, Solo & Training modes, and Socket.IO 1-4 player co-op."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#090d16" />
+    <link rel="canonical" href="https://tejapriyan-infinite-heist.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tejapriyan-infinite-heist.vercel.app/" />
+    <meta property="og:site_name" content="THE INFINITE HEIST" />
+    <meta property="og:title" content="THE INFINITE HEIST · 3D AI-Director Stealth Escape Game" />
+    <meta
+      property="og:description"
+      content="Infiltrate an 11-room procedural 3D facility while THE WARDEN intercepts whispered plans and adapts guards, cameras, and security doors in real time."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="THE INFINITE HEIST · 3D Stealth Escape Game" />
+    <meta
+      name="twitter:description"
+      content="3D React Three Fiber stealth-heist game with BFS-verified procedural rooms, 7-state guard AI, and THE WARDEN adaptive AI Director."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "VideoGame",
+            "name": "THE INFINITE HEIST",
+            "url": "https://tejapriyan-infinite-heist.vercel.app/",
+            "genre": ["Stealth", "Action", "Strategy"],
+            "playMode": ["SinglePlayer", "CoOp", "MultiPlayer"],
+            "applicationCategory": "Game",
+            "operatingSystem": "Web Browser",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "description": "3D Three.js cooperative stealth-heist game for 1-4 players powered by THE WARDEN, an adaptive AI Game Director operating over an 11-room BFS-verified procedural facility with 7-state guard AI and raycast line-of-sight.",
+            "author": { "@type": "Person", "name": "Teja Priyan", "url": "https://github.com/TejaPriyan" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can I play THE INFINITE HEIST solo without setting up a server or API key?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Play Solo and Training Simulation run the entire 3D facility, 7-state guard AI, and THE WARDEN's OfflineScriptedDirector directly in your browser with zero backend or API key required."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does THE WARDEN AI Game Director react to players?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "THE WARDEN listens to player movement patterns, noise, and optional microphone or text-whisper plans, dynamically redirecting guards, locking doors, and activating cameras while enforcing strict fairness checks so an escape path always remains solvable."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>THE INFINITE HEIST requires JavaScript and WebGL enabled to play in your browser.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

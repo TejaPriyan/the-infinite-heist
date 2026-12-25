@@ -1,0 +1,7 @@
+# THE INFINITE HEIST — 3D AI-Director Co-Op Stealth Escape Game
+
+> A 3D React Three Fiber + Three.js stealth-heist game for 1–4 players powered by THE WARDEN, an adaptive AI Game Director with deterministic collision, 7-state guard AI, BFS-verified procedural facility layouts, Solo/Training client-side simulation, and Express + Socket.IO authoritative multiplayer.
+
+- Live Game (Solo & Training): https://tejapriyan-infinite-heist.vercel.app/
+- Repository: https://github.com/TejaPriyan/the-infinite-heist
+- Author: Teja Priyan (https://github.com/TejaPriyan)

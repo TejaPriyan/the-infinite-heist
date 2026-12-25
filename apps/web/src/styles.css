@@ -1,0 +1,132 @@
+:root {
+  --bg-deep: #070a0f;
+  --bg-panel: rgba(14, 21, 33, 0.86);
+  --cyan: #00f0ff;
+  --emerald: #00ff9d;
+  --crimson: #ff2a55;
+  --amber: #ffae00;
+  --text-main: #e6f1ff;
+  --text-dim: #7f94b0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body, html, #root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: 'Inter', 'Segoe UI', Roboto, monospace, sans-serif;
+}
+
+.overlay-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(10, 18, 28, 0.65), rgba(5, 8, 13, 0.94));
+  z-index: 20;
+  padding: 24px;
+}
+
+.glass-panel {
+  background: var(--bg-panel);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  border-radius: 8px;
+  padding: 28px;
+  max-width: 780px;
+  width: 100%;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+}
+
+.title-xl {
+  font-size: 2.6rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+
+.tagline {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 24px;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn {
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.45);
+  color: var(--text-main);
+  padding: 12px 18px;
+  border-radius: 5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: rgba(0, 240, 255, 0.22);
+  border-color: var(--cyan);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  border-color: var(--crimson);
+  background: rgba(255, 42, 85, 0.14);
+}
+
+.hud-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+}
+
+.hud-interactive {
+  pointer-events: auto;
+}
+
+.hud-box {
+  background: rgba(8, 14, 24, 0.82);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+
+.input-field {
+  background: rgba(5, 10, 18, 0.9);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  color: var(--text-main);
+  padding: 10px 12px;
+  border-radius: 4px;
+  width: 100%;
+  font-size: 0.95rem;
+}
